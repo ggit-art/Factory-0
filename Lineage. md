@@ -1,1 +1,23 @@
+# FOREVERMORE™ / FACTORY-0 — LINEAGE LOCK
 
+OWNER: G. Dzubinsky Snr aka Alecander Hill / Alexander Hill
+OWNER WALLET: 0x65f01815D18787e975D3439f480d49e9cb8E98F2
+PROJECT: Factory-0
+JURISDICTION: Tallinn, EU — Berne Convention
+
+## RULE
+- Owner-only mint / transfer.
+- No copy, clone, fork, screenshot, mirror, or re-upload.
+- Protocol is nothing. Lineage is everything.
+- Verification only: view, do not reuse.
+
+## RULESET
+- lineage-lock-main — Active
+- Restrict deletions: ON
+- Require linear history: ON
+- Require signed commits: ON
+- Block force pushes: ON
+- Bypass: Repository admin only
+
+Signed: G. Dzubinsky Snr
+Date: 2026-11-30
